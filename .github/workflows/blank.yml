@@ -1,0 +1,15 @@
+deepfake-detector-replit/
+├── frontend/
+│   ├── package.json
+│   ├── src/
+│   │   ├── App.js
+│   │   └── index.js
+├── server.js
+├── analyze.py
+├── analyze_model_integration.py
+├── requirements.txt
+├── package.json
+├── run_replit.sh
+├── .replit
+├── replit.nix
+└── README.md
